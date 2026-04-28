@@ -1,22 +1,25 @@
 # Automation Templates
 
-Production-ready automation workflows and agentic AI templates by [Osman Iskander](https://github.com/).
+Production-ready n8n workflow templates by [Osman Iskander](https://github.com/iskandory).
 
 ## Templates
 
 | Name | Type | File |
 |------|------|------|
-| Lead Nurture Pipeline | n8n | [`templates/lead-nurture-pipeline.json`](templates/lead-nurture-pipeline.json) |
-| Content Automation System | Make | [`templates/content-automation-system.json`](templates/content-automation-system.json) |
-| CLAUDE.md Agentic Workflow | Agentic | [`templates/claude-md-agentic-workflow.md`](templates/claude-md-agentic-workflow.md) |
-| Cold Email AI Agent | n8n | [`templates/cold-email-ai-agent.json`](templates/cold-email-ai-agent.json) |
+| Invoice Agent | n8n | [`templates/invoice-agent.json`](templates/invoice-agent.json) |
+| UGC Ads — Veo & Sora | n8n | [`templates/ugc-ads-veo-sora.json`](templates/ugc-ads-veo-sora.json) |
 
 ## Usage
 
-1. Click any file above
-2. Click the **Raw** button on GitHub
-3. Copy the URL — that's your direct download link
-4. Import the `.json` into n8n or Make, or drop the `.md` into your Claude project
+1. Click any template above
+2. Click the **Raw** button on GitHub, then save the file
+3. In n8n: **Workflows → Import from File** → select the downloaded `.json`
+4. Replace `YOUR_CREDENTIAL_ID`, `YOUR_SHEET_ID`, etc. with your own values
+5. Activate the workflow
+
+## Note on Sanitization
+
+All credential references, webhook IDs, and resource IDs (Google Sheets, Drive, etc.) have been replaced with placeholders like `YOUR_SHEET_ID`. You'll need to wire up your own credentials and resources after import.
 
 ## License
 
