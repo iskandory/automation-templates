@@ -1,0 +1,13 @@
+{
+  "name": "Content Automation System",
+  "scenario": {
+    "modules": [
+      { "module": "schedule", "label": "Daily Topic Trigger" },
+      { "module": "claude-ai", "label": "Generate Article Draft" },
+      { "module": "notion", "label": "Save Draft to Notion" },
+      { "module": "buffer", "label": "Schedule Social Posts" },
+      { "module": "gmail", "label": "Notify Editor" }
+    ]
+  },
+  "_comment": "Make.com scenario blueprint. Import via Make → Create Scenario → Import Blueprint."
+}

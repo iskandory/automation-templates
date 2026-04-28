@@ -1,0 +1,37 @@
+{
+  "name": "Lead Nurture Pipeline",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Webhook - New Lead",
+      "type": "n8n-nodes-base.webhook",
+      "position": [240, 300]
+    },
+    {
+      "parameters": {},
+      "name": "Score Lead (OpenAI)",
+      "type": "n8n-nodes-base.openAi",
+      "position": [460, 300]
+    },
+    {
+      "parameters": {},
+      "name": "Branch by Score",
+      "type": "n8n-nodes-base.switch",
+      "position": [680, 300]
+    },
+    {
+      "parameters": {},
+      "name": "HubSpot - Create Contact",
+      "type": "n8n-nodes-base.hubspot",
+      "position": [900, 200]
+    },
+    {
+      "parameters": {},
+      "name": "Gmail - Send Welcome",
+      "type": "n8n-nodes-base.gmail",
+      "position": [900, 400]
+    }
+  ],
+  "connections": {},
+  "_comment": "Replace credentials and webhook config before importing into n8n."
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Cold Email AI Agent",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Schedule - Daily Run",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [240, 300]
+    },
+    {
+      "parameters": {},
+      "name": "Apollo - Fetch Prospects",
+      "type": "n8n-nodes-base.httpRequest",
+      "position": [460, 300]
+    },
+    {
+      "parameters": {},
+      "name": "OpenAI - Research & Personalize",
+      "type": "n8n-nodes-base.openAi",
+      "position": [680, 300]
+    },
+    {
+      "parameters": {},
+      "name": "Instantly - Add to Campaign",
+      "type": "n8n-nodes-base.httpRequest",
+      "position": [900, 300]
+    },
+    {
+      "parameters": {},
+      "name": "Webhook - Reply Detection",
+      "type": "n8n-nodes-base.webhook",
+      "position": [240, 500]
+    },
+    {
+      "parameters": {},
+      "name": "OpenAI - Classify Reply",
+      "type": "n8n-nodes-base.openAi",
+      "position": [460, 500]
+    },
+    {
+      "parameters": {},
+      "name": "Slack - Notify on Hot Lead",
+      "type": "n8n-nodes-base.slack",
+      "position": [680, 500]
+    }
+  ],
+  "connections": {},
+  "_comment": "Cold email automation with AI personalization and reply triage. Replace credentials before importing into n8n."
+}
